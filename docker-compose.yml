@@ -1,0 +1,7 @@
+services:
+  merkle-verify:
+    build: .
+    env_file:
+      - .env
+    environment:
+      RPC_URL: ${RPC_URL:-https://eth-mainnet.g.alchemy.com/v2/demo}
